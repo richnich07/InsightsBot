@@ -10,8 +10,6 @@ Displays insights through a conversational interface
 
 Built for modern, AI-powered data exploration.
 
-To run the frontend: npm install
-                     npm run dev
+To run the frontend: "npm install" and "npm run dev"
 
-To run the backend: venv\Scripts\activate
-                    python -m uvicorn src.main:app --reload
+To run the backend: "venv\Scripts\activate" and "python -m uvicorn src.main:app --reload"
